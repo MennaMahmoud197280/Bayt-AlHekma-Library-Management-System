@@ -66,4 +66,4 @@ The application uses arrays to store library items and members in memory. Each a
 Data is not saved after the application is closed.
 
 ## Testing
-The project includes a `TESTS.md` file documenting the required test cases, expected results, and actual results.
+The project includes a `TESTS.md` file documenting the required test cases, expected results, and actual results. 
