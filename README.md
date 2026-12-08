@@ -67,6 +67,3 @@ Data is not saved after the application is closed.
 
 ## Testing
 The project includes a `TESTS.md` file documenting the required test cases, expected results, and actual results.
-
-## Author
-Menna Mahmoud
