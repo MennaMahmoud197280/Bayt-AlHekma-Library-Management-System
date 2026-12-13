@@ -26,6 +26,7 @@ public class Library {
         itemCount++;
 
         System.out.println("Item added successfully!");
+        System.out.println(item.getSummary());
         return true;
     }
     public boolean registerMember(Member member){
@@ -47,6 +48,8 @@ public class Library {
         members[memberCount]=member;
         memberCount++;
         System.out.println("Member added successfully!");
+        System.out.println(member.getSummary());
+
         return true;
     }
 
